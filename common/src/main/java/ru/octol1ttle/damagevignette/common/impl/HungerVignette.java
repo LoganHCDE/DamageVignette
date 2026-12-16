@@ -1,7 +1,7 @@
 package ru.octol1ttle.damagevignette.common.impl;
 
 import java.util.function.Supplier;
-import net.minecraft.entity.player.PlayerEntity;
+import net.minecraft.world.entity.player.Player;
 import ru.octol1ttle.damagevignette.common.api.Vignette;
 import ru.octol1ttle.damagevignette.common.config.VignetteSettings;
 
@@ -11,7 +11,7 @@ public class HungerVignette extends Vignette {
     }
 
     @Override
-    public float getStrength(PlayerEntity player) {
-        return (20.0f - player.getHungerManager().getFoodLevel()) / 20.0f;
+    public float getStrength(Player player) {
+        return (20.0f - player.getFoodData().getFoodLevel()) / 20.0f;
     }
 }

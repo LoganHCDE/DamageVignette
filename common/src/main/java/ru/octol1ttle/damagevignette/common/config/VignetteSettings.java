@@ -1,7 +1,6 @@
 package ru.octol1ttle.damagevignette.common.config;
 
 import java.awt.Color;
-import net.minecraft.util.math.MathHelper;
 
 public class VignetteSettings {
     public Color color;
@@ -15,11 +14,11 @@ public class VignetteSettings {
     }
 
     public float scale(float strength) {
-        strength = MathHelper.clamp(strength, 0.0f, 1.0f);
+        strength = Math.clamp(strength, 0.0f, 1.0f);
 
-        float min = MathHelper.clamp(this.minimumStrengthThreshold, 0.0f, maximumStrengthThreshold);
-        float max = MathHelper.clamp(this.maximumStrengthThreshold, min, 1.0f);
+        float min = Math.clamp(this.minimumStrengthThreshold, 0.0f, maximumStrengthThreshold);
+        float max = Math.clamp(this.maximumStrengthThreshold, min, 1.0f);
 
-        return MathHelper.clamp((strength - min) / (max - min), 0.0f, 1.0f);
+        return Math.clamp((strength - min) / (max - min), 0.0f, 1.0f);
     }
 }

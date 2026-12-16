@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "damagevignette-test",
+  "version": "1.0.0",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-client-gametest": ["ru.octol1ttle.damagevignette.test.DamageVignetteClientTest"]
+  },
+  "mixins": ["damagevignette-test.mixins.json"]
+}

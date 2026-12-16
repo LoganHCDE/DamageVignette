@@ -1,7 +1,7 @@
 package ru.octol1ttle.damagevignette.common.impl;
 
 import java.util.function.Supplier;
-import net.minecraft.entity.player.PlayerEntity;
+import net.minecraft.world.entity.player.Player;
 import ru.octol1ttle.damagevignette.common.api.Vignette;
 import ru.octol1ttle.damagevignette.common.config.VignetteSettings;
 
@@ -11,7 +11,7 @@ public class AirVignette extends Vignette {
     }
 
     @Override
-    public float getStrength(PlayerEntity player) {
-        return (player.getMaxAir() - player.getAir()) / (float) player.getMaxAir();
+    public float getStrength(Player player) {
+        return (player.getMaxAirSupply() - player.getAirSupply()) / (float) player.getMaxAirSupply();
     }
 }
